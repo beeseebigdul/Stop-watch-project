@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(223, 109, 109);
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#display {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+button:active {
+    background-color: #0056b3;
+
+}
+/* ...existing code... */
+
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+    #display {
+        font-size: 36px;
+        margin-bottom: 16px;
+    }
+
+    button {
+        padding: 10px 12px;
+        font-size: 15px;
+        margin: 4px;
+    }
+}
+
+
+/* ...existing code... */
+
+/* Light theme (default) */
+body {
+    background: #ee2b2b;
+    color: #222;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Dark theme */
+body.dark-theme {
+    background: #181818;
+    color: #f5f5f5;
+}
+
+body.dark-theme .stopwatch {
+    background: #232323;
+    color: #f5f5f5;
+}
+
+#theme-toggle {
+    margin-top: 1em;
+    padding: 0.5em 1em;
+    cursor: pointer;
+}
+
+/* ...existing code... */
+
+/* General responsive improvements */
+.container {
+    max-width: 400px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* iPad (portrait & landscape) */
+@media (max-width: 1024px) {
+    .container {
+        width: 95%;
+        padding: 18px;
+        border-radius: 9px;
+    }
+    #display {
+        font-size: 32px;
+    }
+    button {
+        font-size: 15px;
+        padding: 10px 10px;
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+    body {
+        padding: 8px;
+        height: auto;
+    }
+    .container {
+        width: 100%;
+        min-width: unset;
+        padding: 8px;
+        border-radius: 6px;
+    }
+    #display {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+    button {
+        width: 100%;
+        margin: 6px 0;
+        font-size: 13px;
+        padding: 10px 0;
+    }
+}
+
+/* ...existing code... */
